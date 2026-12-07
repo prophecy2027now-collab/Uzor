@@ -1,11 +1,11 @@
 {
-  "version": "0.1.21",
-  "build": 2026110421,
-  "url": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.21/Uzor-0.1.21-android-arm64.apk",
+  "version": "0.1.22",
+  "build": 2026110422,
+  "url": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.22/Uzor-0.1.22-android-arm64.apk",
   "arches": {
-    "arm64-v8a": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.21/Uzor-0.1.21-android-arm64.apk"
+    "arm64-v8a": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.22/Uzor-0.1.22-android-arm64.apk"
   },
-  "sha256": "ae1285b87a469cdc1a2f37c5f19d33f324a7bf1c1ac0523739dcdc45b9f1c7ee",
-  "notes": "обновление",
+  "sha256": "5f315cf1be02ea6fbf7d4e644eb70848a52585dd16649ac07cec7a4d40464450",
+  "notes": "скрытое меню",
   "force": false
 }
