@@ -1,11 +1,11 @@
 {
-  "version": "0.1.24",
-  "build": 2026110424,
-  "url": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.24/Uzor-0.1.24-android-arm64.apk",
+  "version": "0.1.25",
+  "build": 2026110425,
+  "url": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.25/Uzor-0.1.25-android-arm64.apk",
   "arches": {
-    "arm64-v8a": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.24/Uzor-0.1.24-android-arm64.apk"
+    "arm64-v8a": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.25/Uzor-0.1.25-android-arm64.apk"
   },
-  "sha256": "a74f0e84e839cf8c228a21a8a595a492f7314aa75f5e54b8061cb8f6a49df151",
-  "notes": "Обновление",
+  "sha256": "8aa4734d5a19680562e7b5a579f904c4f5a4500eb4d7494f894e72aa673941ac",
+  "notes": "feat: add silent update support and auto-update flow\n\n- Add Android permission for silent package installation.\n- Implement silent update capability in AppPlugin.\n- Improve download stability with increased timeouts and progress polling.\n- Integrate automated update checks and user configuration in UI.",
   "force": false
 }
