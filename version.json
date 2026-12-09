@@ -1,11 +1,11 @@
 {
-  "version": "0.1.27",
-  "build": 2026110427,
-  "url": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.27/Uzor-0.1.27-android-arm64.apk",
+  "version": "0.1.28",
+  "build": 2026110428,
+  "url": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.28/Uzor-0.1.28-android-arm64.apk",
   "arches": {
-    "arm64-v8a": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.27/Uzor-0.1.27-android-arm64.apk"
+    "arm64-v8a": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.28/Uzor-0.1.28-android-arm64.apk"
   },
-  "sha256": "7f0805b4b8e9307c8afad12c01790ec4438ad2003e2804a165d0adabbc483935",
-  "notes": "feat: add Windows release mirroring scripts and UI card\n\nImplement standalone Windows helper scripts (`mirror_release.py` and batch runner) along with a UI card component to easily copy or download them for automated, zero-identification GitHub repository releases. Also enhance skin update error handling, configuration parsing, and workflow triggers.",
+  "sha256": "906a8b56673910ff16db959c53b22b2baae25332e399439240ff94ff3c2385a3",
+  "notes": "добавление обхода зоны ru",
   "force": false
 }
