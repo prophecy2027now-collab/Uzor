@@ -1,11 +1,11 @@
 {
-  "version": "0.1.29",
-  "build": 2026110429,
-  "url": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.29/Uzor-0.1.29-android-arm64.apk",
+  "version": "0.1.30",
+  "build": 2026110430,
+  "url": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.30/Uzor-0.1.30-android-arm64.apk",
   "arches": {
-    "arm64-v8a": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.29/Uzor-0.1.29-android-arm64.apk"
+    "arm64-v8a": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.30/Uzor-0.1.30-android-arm64.apk"
   },
-  "sha256": "4458ca3602307772fa0f4cbae68e2d2e2132e6181c7400132e2f2262d456fbea",
-  "notes": "доступ к зоне ру. Ошибки правим",
+  "sha256": "1dd1d027945d2bdfdd758aa20f6327888405be3be48ba5f467a9d465be098c84",
+  "notes": "исправляем фильтры рекламы и 18 плюс",
   "force": false
 }
