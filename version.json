@@ -1,11 +1,11 @@
 {
-  "version": "0.1.30",
-  "build": 2026110430,
-  "url": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.30/Uzor-0.1.30-android-arm64.apk",
+  "version": "0.1.32",
+  "build": 2026110432,
+  "url": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.32/Uzor-0.1.32-android-arm64.apk",
   "arches": {
-    "arm64-v8a": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.30/Uzor-0.1.30-android-arm64.apk"
+    "arm64-v8a": "https://github.com/prophecy2027now-collab/Uzor/releases/download/v0.1.32/Uzor-0.1.32-android-arm64.apk"
   },
-  "sha256": "1dd1d027945d2bdfdd758aa20f6327888405be3be48ba5f467a9d465be098c84",
-  "notes": "исправляем фильтры рекламы и 18 плюс",
+  "sha256": "2f4ad747737c51fdd60867faaa1a1a9d93c624edf2d3a633168ebd7117e5321f",
+  "notes": "test(skin): update skinDefaultGroupNameFromNames test call\n\nUpdate test invocation to match the updated method signature by providing the second parameter as null.",
   "force": false
 }
